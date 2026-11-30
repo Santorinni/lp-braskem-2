@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Flare: tecnologia a serviço da segurança industrial | Braskem</title>
+  <meta name="description" content="Conheça os sistemas de flare utilizados pela Braskem no Grande ABC — stack flare, ground flare e flare enclausurado — e entenda como esses equipamentos contribuem para a segurança das operações industriais.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0055A2">
+  <!-- Defina a URL final de publicação antes do go-live (ver README.md) -->
+  <!-- <link rel="canonical" href="https://www.dgabc.com.br/URL-FINAL"> -->
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Diário do Grande ABC">
+  <meta property="og:title" content="Flare: tecnologia a serviço da segurança industrial">
+  <meta property="og:description" content="Stack flare, ground flare e flare enclausurado: entenda os sistemas de segurança utilizados pela Braskem no Grande ABC.">
+  <meta property="og:image" content="assets/img/og-flare-braskem.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vista aérea de unidade industrial da Braskem com stack flare ao centro">
+  <meta property="article:section" content="Conteúdo patrocinado">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flare: tecnologia a serviço da segurança industrial">
+  <meta name="twitter:description" content="Entenda os sistemas de flare utilizados pela Braskem no Grande ABC.">
+  <meta name="twitter:image" content="assets/img/og-flare-braskem.jpg">
+
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/wix-madefor-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/wix-madefor-text-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/stack-flare-ceu.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Flare: tecnologia a serviço da segurança industrial",
+    "description": "Conheça os diferentes sistemas de flare utilizados pela Braskem no Grande ABC e entenda como esses equipamentos contribuem para a segurança das operações industriais.",
+    "inLanguage": "pt-BR",
+    "image": ["assets/img/og-flare-braskem.jpg"],
+    "publisher": { "@type": "Organization", "name": "Diário do Grande ABC", "url": "https://www.dgabc.com.br/" },
+    "sponsor": { "@type": "Organization", "name": "Braskem", "url": "https://www.braskem.com.br/" },
+    "about": ["Flare", "Segurança industrial", "Braskem", "Grande ABC"]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+<!-- Ícones (sprite) -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.5" fill="currentColor"/><path d="M3.5 22c0-5 3.8-8.5 8.5-8.5s8.5 3.5 8.5 8.5z" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m16 16 6 6" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></g></symbol>
+  <symbol id="i-gas" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M3 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 13c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></g></symbol>
+  <symbol id="i-pressure" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M3.5 17a8.5 8.5 0 1 1 17 0"/><path d="M12 17l4.5-5.5"/><circle cx="12" cy="17" r="1.4" fill="currentColor"/><path d="M6 13.2l1 .6M12 8.5v1.2M18 13.2l-1 .6"/></g></symbol>
+  <symbol id="i-process" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5.5" r="2.5"/><circle cx="19" cy="18.5" r="2.5"/><path d="M7.5 12h4.5M12 12c0-4 2-6.5 4.5-6.5M12 12c0 4 2 6.5 4.5 6.5"/></g></symbol>
+  <symbol id="i-elevated" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8M9 22l3-14 3 14M6 22h12"/><path d="M12 6c-1.6-1.4-1-3.2 0-4 1 .8 1.6 2.6 0 4z"/></g></symbol>
+  <symbol id="i-groundlevel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20v-6h16v6"/><path d="M8.5 14c-1.4-1.3-.8-3 0-3.8.8.8 1.4 2.5 0 3.8zM15.5 14c-1.4-1.3-.8-3 0-3.8.8.8 1.4 2.5 0 3.8z"/></g></symbol>
+  <symbol id="i-steam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M8 20c-2-2 2-4 0-6s2-4 0-6M13 20c-2-2 2-4 0-6s2-4 0-6M18 20c-2-2 2-4 0-6s2-4 0-6"/></g></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="i-eye-low" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><path d="M4 20 20 4"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.5v6c0 4.6 3.2 8.4 7.5 10 4.3-1.6 7.5-5.4 7.5-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tremor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h3l2-5 3 10 3-12 3 9 2-2h4"/></g></symbol>
+  <symbol id="i-cylinder" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75"><ellipse cx="12" cy="5" rx="6" ry="2"/><path d="M6 5v14c0 1.1 2.7 2 6 2s6-.9 6-2V5M6 10c0 1.1 2.7 2 6 2s6-.9 6-2M6 15c0 1.1 2.7 2 6 2s6-.9 6-2"/></g></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.2"/></g></symbol>
+  <symbol id="i-hot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c-4 0-6.5-2.7-6.5-6.3 0-4.2 4-6.2 4.5-11.2 3.5 2.3 8.5 6.4 8.5 11.2 0 3.6-2.5 6.3-6.5 6.3z"/><path d="M12 22c-1.7 0-2.8-1.2-2.8-2.8 0-2 1.6-3 2.8-5 1.2 2 2.8 3 2.8 5 0 1.6-1.1 2.8-2.8 2.8z"/></g></symbol>
+  <symbol id="i-cold" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9 4l3 2.5L15 4M9 20l3-2.5 3 2.5"/></g></symbol>
+  <symbol id="g-stack" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 46V14M20 46l4-32 4 32M14 46h20M24 30l-10 16M24 30l10 16M21 22h6M21 32h6"/><path d="M24 11c-3-2.6-1.8-6.2 0-8 1.8 1.8 3 5.4 0 8z"/></g></symbol>
+  <symbol id="g-ground" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 42h42M7 42V26h34v16M12 26v16M18 26v16M24 26v16M30 26v16M36 26v16"/><path d="M17 24c-3-2.6-1.8-6.2 0-8 1.8 1.8 3 5.4 0 8zM31 24c-3-2.6-1.8-6.2 0-8 1.8 1.8 3 5.4 0 8z"/></g></symbol>
+  <symbol id="g-encl" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="8" rx="11" ry="3.5"/><path d="M13 8v32c0 2 4.9 3.5 11 3.5S35 42 35 40V8M13 16c0 2 4.9 3.5 11 3.5S35 18 35 16M13 24c0 2 4.9 3.5 11 3.5S35 26 35 24M13 32c0 2 4.9 3.5 11 3.5S35 34 35 32"/></g></symbol>
+</svg>
+
+<!-- ============ 01 · HEADER DIÁRIO DO GRANDE ABC ============ -->
+<header class="dg" id="topo">
+  <div class="dg__bar">
+    <div class="dg__inner">
+      <div class="dg__left">
+        <button class="dg__menu" type="button" aria-haspopup="dialog" aria-controls="dg-drawer" data-open-drawer>
+          <svg aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span>
+        </button>
+        <span class="dg__divider" aria-hidden="true"></span>
+        <img class="dg__selo" src="assets/img/selo-desafio-redacao.png" width="246" height="243" alt="20º Desafio de Redação — Diário do Grande ABC">
+      </div>
+      <div class="dg__brand">
+        <a href="https://www.dgabc.com.br/" class="dg__logo-link" aria-label="Diário do Grande ABC — página inicial">
+          <img class="dg__logo" src="assets/img/logo-dgabc-branco.png" width="548" height="48" alt="Diário do Grande ABC">
+        </a>
+        <p class="dg__date"><time datetime="2026-11-30" data-today>Segunda-Feira, 30 de Novembro de 2026</time></p>
+      </div>
+      <div class="dg__right">
+        <a class="dg__login" href="https://www.dgabc.com.br/Login" title="Já é assinante? Faça o login.">
+          <span>Entrar</span><svg aria-hidden="true"><use href="#i-user"/></svg>
+        </a>
+        <a class="dg__search-btn" href="https://www.dgabc.com.br/Buscas/Home?palavra=" aria-label="Buscar no acervo do Diário do Grande ABC" aria-controls="dg-search" aria-expanded="false" data-search-toggle>
+          <svg aria-hidden="true"><use href="#i-search"/></svg>
+        </a>
+      </div>
+    </div>
+    <form class="dg__search" id="dg-search" action="https://www.dgabc.com.br/Buscas/Home" method="get" role="search" hidden>
+      <label class="sr-only" for="dg-q">Faça uma busca no acervo do DGABC</label>
+      <input id="dg-q" name="palavra" type="search" placeholder="Faça uma busca no acervo do DGABC" autocomplete="off">
+      <button type="submit">Buscar</button>
+    </form>
+  </div>
+  <nav class="dg__nav" aria-label="Editorias do Diário do Grande ABC">
+    <ul>
+      <li><a class="c-top10" href="https://www.dgabc.com.br/Top10">top10</a></li>
+      <li><a class="c-eleicoes" href="https://www.dgabc.com.br/Eleicoes/Home/Apuracao2026">Eleições 2026</a></li>
+      <li><a class="c-setecidades" href="https://www.dgabc.com.br/Editoria/1/setecidades">setecidades</a></li>
+      <li><a class="c-economia" href="https://www.dgabc.com.br/Editoria/3/economia">economia</a></li>
+      <li><a class="c-politica" href="https://www.dgabc.com.br/Editoria/2/politica">política</a></li>
+      <li><a class="c-esportes" href="https://www.dgabc.com.br/Editoria/4/esportes">esportes</a></li>
+      <li><a class="c-nacional" href="https://www.dgabc.com.br/Editoria/6/nacional">nacional</a></li>
+      <li><a class="c-cultura" href="https://www.dgabc.com.br/Editoria/5/cultura-lazer">cultura&amp;lazer</a></li>
+      <li><a class="c-diarinho" href="https://www.dgabc.com.br/Editoria/11/diarinho">diarinho</a></li>
+      <li><a class="c-colunas" href="https://www.dgabc.com.br/Colunas/Home">colunas</a></li>
+      <li><a class="c-viral" href="https://www.dgabc.com.br/Editoria/10144/viral">viral</a></li>
+      <li><a class="c-marketplace" href="https://marketplace.dgabc.com.br">marketplace</a></li>
+    </ul>
+  </nav>
+</header>
+
+<dialog class="drawer" id="dg-drawer" aria-label="Menu do Diário do Grande ABC">
+  <div class="drawer__head">
+    <img src="assets/img/logo-dgabc-branco.png" width="548" height="48" alt="Diário do Grande ABC">
+    <button type="button" class="drawer__close" data-close-drawer aria-label="Fechar menu"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <nav aria-label="Editorias">
+    <p class="drawer__title">Editorias</p>
+    <ul class="drawer__list">
+      <li><a href="https://www.dgabc.com.br/Top10">Top 10</a></li>
+      <li><a href="https://www.dgabc.com.br/Eleicoes/Home/Apuracao2026">Eleições 2026</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/1/setecidades">Setecidades</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/3/economia">Economia</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/2/politica">Política</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/4/esportes">Esportes</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/6/nacional">Nacional</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/5/cultura-lazer">Cultura &amp; Lazer</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/11/diarinho">Diarinho</a></li>
+      <li><a href="https://www.dgabc.com.br/Colunas/Home">Colunas</a></li>
+      <li><a href="https://www.dgabc.com.br/Editoria/10144/viral">Viral</a></li>
+      <li><a href="https://marketplace.dgabc.com.br">Marketplace</a></li>
+    </ul>
+    <p class="drawer__title">Serviços</p>
+    <ul class="drawer__list drawer__list--small">
+      <li><a href="https://www.dgabc.com.br/Assinaturas/Produtos">Assine</a></li>
+      <li><a href="https://www.dgabc.com.br/Clube/Home">Clube do Assinante</a></li>
+      <li><a href="https://www.dgabc.com.br/midiakit/">Anuncie</a></li>
+      <li><a href="https://www.dgabc.com.br/Servicos/Faleconosco">Fale conosco</a></li>
+    </ul>
+  </nav>
+</dialog>
+
+<!-- Identificação de conteúdo patrocinado -->
+<aside class="sponsor" aria-label="Identificação de conteúdo patrocinado">
+  <div class="sponsor__inner">
+    <span class="sponsor__tag">Conteúdo patrocinado</span>
+    <span class="sponsor__by">Oferecido por</span>
+    <img class="sponsor__logo" src="assets/img/logo-braskem-negativo.png" width="366" height="110" alt="Braskem">
+  </div>
+</aside>
+
+<main id="conteudo">
+
+  <!-- ============ 02 · HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <svg class="hero__art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <path class="hero__line" d="M-60 640 C 260 560, 520 820, 860 700 S 1320 520, 1500 600" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+      <path class="hero__line hero__line--2" d="M-60 780 C 380 700, 640 900, 1000 790 S 1380 650, 1500 700" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/>
+    </svg>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <img class="hero__logo enter enter-d0" src="assets/img/logo-braskem-negativo.png" width="366" height="110" alt="Braskem">
+        <p class="eyebrow eyebrow--light enter enter-d1">Especial · Segurança industrial no Grande ABC</p>
+        <h1 class="hero__title enter enter-d2" id="hero-title"><span class="hl-yellow">Flare:</span> tecnologia a serviço da segurança industrial</h1>
+        <p class="hero__lede enter enter-d3">Conheça os diferentes sistemas de flare utilizados pela Braskem no Grande ABC e entenda como esses equipamentos contribuem para a segurança das operações industriais.</p>
+        <div class="hero__actions enter enter-d4">
+          <a class="btn btn--primary" href="#como-funciona">Entenda como funciona<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#tipos">Conheça os três tipos</a>
+        </div>
+      </div>
+      <figure class="hero__media enter enter--media enter-d2">
+        <div class="hero__frame">
+          <img src="assets/img/stack-flare-ceu.webp" width="340" height="1000" alt="Stack flare da Braskem em operação contra o céu azul: a chama controlada no topo de uma estrutura elevada, sustentada por cabos." fetchpriority="high" decoding="async" data-parallax="-0.06">
+        </div>
+        <figcaption>Stack flare em operação · Foto: Braskem</figcaption>
+      </figure>
+    </div>
+    <svg class="hero__wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="hero-warm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FDC800"/><stop offset="1" stop-color="#EE6F00"/></linearGradient></defs>
+      <path d="M0,62 C 260,8 520,6 760,52 C 1000,98 1220,104 1440,40 L1440,140 L0,140 Z" fill="url(#hero-warm)"/>
+      <path d="M0,92 C 260,40 520,40 760,84 C 1000,128 1220,132 1440,74 L1440,140 L0,140 Z" fill="#fff"/>
+    </svg>
+    <a class="scroll-cue" href="#o-que-e"><span>Role para explorar</span><svg aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+  </section>
+
+  <!-- Navegação por capítulos -->
+  <nav class="chapters" aria-label="Seções deste especial">
+    <ul>
+      <li><a href="#o-que-e" data-chapter><span>01</span>O que é</a></li>
+      <li><a href="#como-funciona" data-chapter><span>02</span>Como funciona</a></li>
+      <li><a href="#tipos" data-chapter><span>03</span>Tipos de flare</a></li>
+      <li><a href="#explore" data-chapter><span>04</span>Explore</a></li>
+      <li><a href="#compare" data-chapter><span>05</span>Compare</a></li>
+      <li><a href="#duvidas" data-chapter><span>06</span>Dúvidas</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ 03 · O QUE É ============ -->
+  <section class="what" id="o-que-e" aria-labelledby="what-title">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="kicker"><span class="kicker__num">01</span>O que é</p>
+        <h2 class="h2" id="what-title">O que é um flare?</h2>
+      </header>
+      <p class="what__lede reveal">O flare é um dispositivo utilizado mundialmente pelas indústrias químicas, petroquímicas e refinarias. Ele é acionado de forma <strong>controlada e com previsibilidade</strong>, sempre que necessário, e é essencial para que a atividade industrial aconteça de forma segura.</p>
+    </div>
+
+    <p class="statement">
+      <span class="sr-only">Dispositivo de segurança industrial</span>
+      <span class="statement__row reveal" aria-hidden="true">Dispositivo</span>
+      <span class="statement__row statement__row--indent reveal" aria-hidden="true">de <em>segurança</em></span>
+      <span class="statement__row statement__row--end reveal" aria-hidden="true">industrial
+        <svg class="statement__swoosh" viewBox="0 0 600 40" preserveAspectRatio="none" focusable="false"><path d="M4 30 C 160 6, 380 4, 596 22" fill="none" stroke="url(#sw)" stroke-width="7" stroke-linecap="round"/><defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#FDC800"/><stop offset="1" stop-color="#EE6F00"/></linearGradient></defs></svg>
+      </span>
+    </p>
+
+    <div class="container what__grid">
+      <figure class="what__figure reveal reveal--mask">
+        <div class="what__photo">
+          <img src="assets/img/vista-aerea-stack.webp" width="800" height="605" loading="lazy" decoding="async" alt="Vista aérea de unidade industrial da Braskem: ao centro, a estrutura elevada de um stack flare; ao fundo, lago, tanques esféricos e áreas de processo." data-parallax="0.05">
+        </div>
+        <figcaption>Vista aérea de unidade industrial da Braskem. Ao centro, a estrutura elevada de um stack flare. · Foto: Braskem</figcaption>
+      </figure>
+
+      <ol class="facts stagger">
+        <li class="facts__item">
+          <span class="facts__n">01</span>
+          <h3>Por que existe</h3>
+          <p>Porque é essencial para que a atividade industrial aconteça de forma segura. Por isso, é utilizado mundialmente por indústrias químicas, petroquímicas e refinarias.</p>
+        </li>
+        <li class="facts__item">
+          <span class="facts__n">02</span>
+          <h3>Qual é a finalidade</h3>
+          <p>Realizar a queima controlada e segura de gases industriais — os eventuais gases residuais dos processos.</p>
+        </li>
+        <li class="facts__item">
+          <span class="facts__n">03</span>
+          <h3>Como é utilizado</h3>
+          <p>É acionado de forma controlada e com previsibilidade, sempre que necessário. O procedimento é integralmente controlado, previsto e seguro.</p>
+        </li>
+        <li class="facts__item">
+          <span class="facts__n">04</span>
+          <h3>Por que é importante</h3>
+          <p>O sistema segue os mais rigorosos padrões e normas internacionais de segurança da indústria.</p>
+        </li>
+      </ol>
+    </div>
+
+    <div class="container">
+      <blockquote class="pull reveal">
+        <p>Existem diferentes tipos de flare para atender às características de cada operação industrial. <strong>Todos desempenham a mesma função de segurança.</strong></p>
+        <footer>Braskem</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ 04 · COMO FUNCIONA ============ -->
+  <section class="how" id="como-funciona" aria-labelledby="how-title">
+    <div class="container">
+      <header class="section-head section-head--light reveal">
+        <p class="kicker kicker--light"><span class="kicker__num">02</span>Como funciona</p>
+        <h2 class="h2" id="how-title">Para onde vão os gases?</h2>
+        <p class="section-head__lede">Nas unidades da Braskem no ABC, a queima é direcionada para o tipo de flare apropriado — ou para mais de um, em alguns casos. A escolha depende das características de cada situação.</p>
+      </header>
+
+      <ul class="factors reveal stagger" aria-label="Fatores considerados no direcionamento da queima">
+        <li><svg aria-hidden="true"><use href="#i-volume"/></svg><span>Volume</span></li>
+        <li><svg aria-hidden="true"><use href="#i-gas"/></svg><span>Tipo dos gases</span></li>
+        <li><svg aria-hidden="true"><use href="#i-pressure"/></svg><span>Pressão</span></li>
+        <li><svg aria-hidden="true"><use href="#i-process"/></svg><span>Etapa do processo</span></li>
+      </ul>
+
+      <div class="flow reveal">
+        <fieldset class="scenarios">
+          <legend>Escolha uma situação descrita pela Braskem</legend>
+          <div class="scenarios__opts">
+            <input class="sr-only" type="radio" name="scenario" id="sc-1" value="baixa" checked>
+            <label for="sc-1" class="scenario">
+              <span class="scenario__icon"><svg aria-hidden="true"><use href="#i-hot"/></svg></span>
+              <span class="scenario__txt"><strong>Correntes de baixa pressão</strong><small>Gases da área quente</small></span>
+            </label>
+            <input class="sr-only" type="radio" name="scenario" id="sc-2" value="alta">
+            <label for="sc-2" class="scenario">
+              <span class="scenario__icon"><svg aria-hidden="true"><use href="#i-cold"/></svg></span>
+              <span class="scenario__txt"><strong>Alta pressão e grandes volumes</strong><small>Gases da área fria</small></span>
+            </label>
+            <input class="sr-only" type="radio" name="scenario" id="sc-3" value="combinado">
+            <label for="sc-3" class="scenario">
+              <span class="scenario__icon"><svg aria-hidden="true"><use href="#i-process"/></svg></span>
+              <span class="scenario__txt"><strong>Mais de um flare</strong><small>Em alguns casos</small></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <figure class="diagram" aria-labelledby="diagram-cap">
+          <!-- Versão horizontal (tablet/desktop) -->
+          <svg class="diagram__svg diagram__svg--h" viewBox="0 0 1000 420" role="img" aria-label="Diagrama ilustrativo: os gases do processo industrial passam por um ponto de direcionamento e seguem para o stack flare, o ground flare ou o flare enclausurado.">
+            <g class="d-source">
+              <rect x="30" y="130" width="200" height="160" rx="6" class="d-box"/>
+              <g class="d-plant" transform="translate(62 160)">
+                <rect x="0" y="34" width="18" height="66"/><rect x="28" y="10" width="14" height="90"/><rect x="52" y="44" width="30" height="56" rx="15"/><rect x="92" y="22" width="12" height="78"/><rect x="112" y="54" width="24" height="46"/>
+              </g>
+              <text x="130" y="322" class="d-label" text-anchor="middle">Processo industrial</text>
+            </g>
+            <path class="d-base" d="M230 210 H 430"/>
+            <path class="d-base" d="M470 210 C 590 210, 600 80, 712 80"/>
+            <path class="d-base" d="M470 210 H 712"/>
+            <path class="d-base" d="M470 210 C 590 210, 600 340, 712 340"/>
+            <path class="d-flow d-flow--all" d="M230 210 H 430"/>
+            <path class="d-flow r-stack" d="M470 210 C 590 210, 600 80, 712 80"/>
+            <path class="d-flow r-ground" d="M470 210 H 712"/>
+            <path class="d-flow r-encl" d="M470 210 C 590 210, 600 340, 712 340"/>
+            <g class="d-node"><rect x="432" y="192" width="36" height="36" transform="rotate(45 450 210)"/><text x="450" y="166" text-anchor="middle" class="d-small">Direcionamento</text></g>
+            <g class="d-dest dest-stack" transform="translate(720 44)">
+              <rect width="250" height="72" rx="6" class="d-card"/>
+              <use href="#g-stack" x="12" y="12" width="48" height="48" class="d-glyph"/>
+              <text x="74" y="32" class="d-title">Stack Flare</text><text x="74" y="54" class="d-sub">estrutura elevada</text>
+            </g>
+            <g class="d-dest dest-ground" transform="translate(720 174)">
+              <rect width="250" height="72" rx="6" class="d-card"/>
+              <use href="#g-ground" x="12" y="12" width="48" height="48" class="d-glyph"/>
+              <text x="74" y="32" class="d-title">Ground Flare</text><text x="74" y="54" class="d-sub">próximo ao nível do solo</text>
+            </g>
+            <g class="d-dest dest-encl" transform="translate(720 304)">
+              <rect width="250" height="72" rx="6" class="d-card"/>
+              <use href="#g-encl" x="12" y="12" width="48" height="48" class="d-glyph"/>
+              <text x="74" y="32" class="d-title">Enclausurado</text><text x="74" y="54" class="d-sub">estrutura mais fechada</text>
+            </g>
+          </svg>
+          <!-- Versão vertical (celular) -->
+          <svg class="diagram__svg diagram__svg--v" viewBox="0 0 360 560" role="img" aria-label="Diagrama ilustrativo: os gases do processo industrial passam por um ponto de direcionamento e seguem para o stack flare, o ground flare ou o flare enclausurado.">
+            <g class="d-source">
+              <rect x="100" y="16" width="160" height="104" rx="6" class="d-box"/>
+              <g class="d-plant" transform="translate(126 36) scale(.8)">
+                <rect x="0" y="34" width="18" height="66"/><rect x="28" y="10" width="14" height="90"/><rect x="52" y="44" width="30" height="56" rx="15"/><rect x="92" y="22" width="12" height="78"/><rect x="112" y="54" width="24" height="46"/>
+              </g>
+              <text x="180" y="146" class="d-label" text-anchor="middle">Processo industrial</text>
+            </g>
+            <path class="d-base" d="M180 160 V 220"/>
+            <path class="d-base" d="M180 256 C 180 320, 60 300, 60 380"/>
+            <path class="d-base" d="M180 256 V 380"/>
+            <path class="d-base" d="M180 256 C 180 320, 300 300, 300 380"/>
+            <path class="d-flow d-flow--all" d="M180 160 V 220"/>
+            <path class="d-flow r-stack" d="M180 256 C 180 320, 60 300, 60 380"/>
+            <path class="d-flow r-ground" d="M180 256 V 380"/>
+            <path class="d-flow r-encl" d="M180 256 C 180 320, 300 300, 300 380"/>
+            <g class="d-node"><rect x="164" y="222" width="32" height="32" transform="rotate(45 180 238)"/><text x="214" y="243" class="d-small">Direcionamento</text></g>
+            <g class="d-dest dest-stack" transform="translate(8 386)"><rect width="104" height="118" rx="6" class="d-card"/><use href="#g-stack" x="28" y="12" width="48" height="48" class="d-glyph"/><text x="52" y="84" text-anchor="middle" class="d-title">Stack</text><text x="52" y="104" text-anchor="middle" class="d-sub">elevado</text></g>
+            <g class="d-dest dest-ground" transform="translate(128 386)"><rect width="104" height="118" rx="6" class="d-card"/><use href="#g-ground" x="28" y="12" width="48" height="48" class="d-glyph"/><text x="52" y="84" text-anchor="middle" class="d-title">Ground</text><text x="52" y="104" text-anchor="middle" class="d-sub">nível do solo</text></g>
+            <g class="d-dest dest-encl" transform="translate(248 386)"><rect width="104" height="118" rx="6" class="d-card"/><use href="#g-encl" x="28" y="12" width="48" height="48" class="d-glyph"/><text x="52" y="84" text-anchor="middle" class="d-title">Enclau-</text><text x="52" y="104" text-anchor="middle" class="d-title">surado</text></g>
+          </svg>
+          <figcaption id="diagram-cap" class="note note--on-dark"><svg aria-hidden="true"><use href="#i-info"/></svg>Representação ilustrativa e simplificada, sem escala, elaborada a partir das informações da Braskem. Não representa o projeto de engenharia dos equipamentos.</figcaption>
+        </figure>
+
+        <div class="flow__out" aria-live="polite">
+          <div class="out out--1">
+            <p class="out__tag">Stack Flare + Enclausurado</p>
+            <p>Correntes de <strong>baixa pressão</strong> são recebidas pelo stack flare, onde o vapor de água é adicionado para a dispersão dos gases queimados. Para a queima dos <strong>gases da área quente</strong>, geralmente é utilizado o stack flare, juntamente com o enclausurado.</p>
+          </div>
+          <div class="out out--2">
+            <p class="out__tag">Ground Flare</p>
+            <p>O ground flare, de <strong>combustão de alta pressão</strong>, é utilizado geralmente para os <strong>gases da área fria</strong>, em grandes volumes e pressão.</p>
+          </div>
+          <div class="out out--3">
+            <p class="out__tag">Combinação de sistemas</p>
+            <p>De acordo com o <strong>volume</strong>, o <strong>tipo dos gases</strong> e a <strong>etapa dos processos</strong>, a queima é direcionada para o tipo de flare apropriado — ou para <strong>mais de um</strong>, em alguns casos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 · TIPOS DE FLARE ============ -->
+  <section class="types" id="tipos" aria-labelledby="types-title">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="kicker"><span class="kicker__num">03</span>Tipos de flare</p>
+        <h2 class="h2" id="types-title">Três sistemas, <span class="nowrap">uma mesma</span> função: segurança</h2>
+        <p class="section-head__lede">Nas unidades industriais do ABC, a Braskem utiliza o stack flare e o ground flare — que pode ser visível ou “enclausurado”, como é chamado.</p>
+      </header>
+      <ul class="type-index reveal stagger" aria-label="Ir para um tipo de flare">
+        <li><a href="#stack"><svg aria-hidden="true"><use href="#g-stack"/></svg><span><small>01</small>Stack Flare</span></a></li>
+        <li><a href="#ground"><svg aria-hidden="true"><use href="#g-ground"/></svg><span><small>02</small>Ground Flare</span></a></li>
+        <li><a href="#enclausurado"><svg aria-hidden="true"><use href="#g-encl"/></svg><span><small>03</small>Ground Flare Enclausurado</span></a></li>
+      </ul>
+    </div>
+
+    <!-- STACK -->
+    <article class="type type--stack" id="stack" aria-labelledby="stack-title">
+      <div class="type__inner">
+        <figure class="stack__media reveal reveal--mask">
+          <div class="stack__photo">
+            <img src="assets/img/stack-flare-torre.webp" width="753" height="2000" loading="lazy" decoding="async" alt="Stack flare da Braskem ao entardecer: torre metálica alta, com plataformas, escadas helicoidais e cabos de sustentação, e a chama controlada no topo.">
+          </div>
+          <div class="stack__ruler" aria-hidden="true"><span>Queima em altura</span></div>
+          <figcaption>Stack flare · Foto: Braskem</figcaption>
+        </figure>
+        <div class="type__body">
+          <p class="type__num reveal reveal--num" aria-hidden="true">01</p>
+          <h3 class="type__title reveal" id="stack-title">Stack Flare</h3>
+          <p class="type__lede reveal">Instalado em uma estrutura elevada, realiza a queima controlada de gases em altura. É o tipo de flare que geralmente conseguimos ver a longa distância.</p>
+          <ul class="features reveal stagger">
+            <li><svg aria-hidden="true"><use href="#i-elevated"/></svg><div><strong>Sistema elevado</strong><span>Instalado em estrutura alta, com a queima no topo.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-pressure"/></svg><div><strong>Correntes de baixa pressão</strong><span>Recebe as correntes de gases de baixa pressão.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-steam"/></svg><div><strong>Vapor de água</strong><span>Adicionado para a dispersão dos gases queimados.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-eye"/></svg><div><strong>Visível a longas distâncias</strong><span>Por estar no alto, a chama pode ser vista de longe.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-hot"/></svg><div><strong>Gases da área quente</strong><span>Geralmente utilizado para essa queima, juntamente com o enclausurado.</span></div></li>
+          </ul>
+          <p class="callout reveal"><svg aria-hidden="true"><use href="#i-shield"/></svg><span>Apesar da visibilidade ampla, é um processo <strong>restrito e controlado</strong>, além de <strong>fiscalizado pelos órgãos ambientais</strong>.</span></p>
+        </div>
+      </div>
+    </article>
+
+    <!-- GROUND -->
+    <article class="type type--ground" id="ground" aria-labelledby="ground-title">
+      <div class="type__inner">
+        <div class="ground__head">
+          <p class="type__num reveal reveal--num" aria-hidden="true">02</p>
+          <h3 class="type__title reveal" id="ground-title">Ground Flare</h3>
+          <p class="type__lede reveal">Instalado próximo ao nível do solo, é usado para a queima de grandes volumes, com combustão de alta pressão e luminosidade alta e “horizontal”.</p>
+        </div>
+        <figure class="ground__media reveal reveal--right">
+          <div class="ground__photo">
+            <img src="assets/img/ground-flare.webp" width="660" height="690" loading="lazy" decoding="async" alt="Ground flare da Braskem: grande estrutura retangular de painéis metálicos próxima ao solo, com duas chamas visíveis acima da cerca, ao entardecer.">
+          </div>
+          <figcaption>Ground flare · Foto: Braskem</figcaption>
+        </figure>
+        <ul class="features features--row reveal stagger">
+          <li><svg aria-hidden="true"><use href="#i-groundlevel"/></svg><div><strong>Nível do solo</strong><span>Sistema localizado próximo ao chão.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-pressure"/></svg><div><strong>Alta pressão</strong><span>Combustão de alta pressão.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-cold"/></svg><div><strong>Gases da área fria</strong><span>Utilizado geralmente para esses gases.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-volume"/></svg><div><strong>Grandes volumes</strong><span>Usado para queima de grandes volumes e pressão.</span></div></li>
+          <li><svg aria-hidden="true"><use href="#i-moon"/></svg><div><strong>Mais perceptível à noite</strong><span>Luminosidade alta e horizontal, bastante visível quando acionado à noite.</span></div></li>
+        </ul>
+        <div class="tremor reveal">
+          <div class="tremor__wave" aria-hidden="true">
+            <svg viewBox="0 0 320 60" preserveAspectRatio="none"><path d="M0 30 H60 L72 12 L86 48 L100 6 L114 54 L128 16 L142 44 L156 24 L170 36 L184 30 H320" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </div>
+          <p><strong>Sensação de “tremor”.</strong> Por estar no chão e ser usado para a queima de grandes volumes, o impacto do ground flare também é sensorial: é o que causa, eventualmente, a sensação de “tremor” durante a queima.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ENCLAUSURADO -->
+    <article class="type type--encl" id="enclausurado" aria-labelledby="encl-title">
+      <div class="type__inner">
+        <figure class="encl__media reveal reveal--left">
+          <div class="encl__rings" aria-hidden="true"><span></span><span></span></div>
+          <div class="encl__photo">
+            <img src="assets/img/flare-enclausurado.webp" width="515" height="437" loading="lazy" decoding="async" alt="Flare enclausurado da Braskem: grande estrutura cilíndrica metálica, de paredes fechadas, cercada por vegetação, sob céu azul.">
+          </div>
+          <div class="encl__detail">
+            <img src="assets/img/flare-enclausurado-detalhe.webp" width="640" height="890" loading="lazy" decoding="async" alt="Detalhe do flare enclausurado: cilindro metálico com plataformas e escadas amarelas de acesso.">
+          </div>
+          <figcaption>Flare enclausurado · Fotos: Braskem</figcaption>
+        </figure>
+        <div class="type__body">
+          <p class="type__num reveal reveal--num" aria-hidden="true">03</p>
+          <h3 class="type__title reveal" id="encl-title">Ground Flare <span class="nowrap">Enclausurado</span></h3>
+          <p class="type__lede reveal">Um tipo de ground flare com estrutura mais fechada, que desempenha a mesma função de segurança dos demais tipos de flare.</p>
+          <ul class="features reveal stagger">
+            <li><svg aria-hidden="true"><use href="#i-cylinder"/></svg><div><strong>Estrutura enclausurada</strong><span>A queima acontece dentro de uma estrutura mais fechada.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-eye-low"/></svg><div><strong>Menor visibilidade externa</strong><span>Tem impacto menor de visibilidade da queima.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-hot"/></svg><div><strong>Atua com o stack</strong><span>Utilizado, juntamente com o stack, na queima dos gases da área quente.</span></div></li>
+          </ul>
+          <p class="callout callout--warm reveal"><svg aria-hidden="true"><use href="#i-info"/></svg><span><strong>Capacidade de queima:</strong> o enclausurado não tem capacidade de queima suficiente em todos os casos. O direcionamento da queima considera o volume, o tipo dos gases e a etapa do processo.</span></p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ 06 · EXPLORE ============ -->
+  <section class="explore" id="explore" aria-labelledby="explore-title">
+    <div class="container">
+      <header class="section-head section-head--light reveal">
+        <p class="kicker kicker--light"><span class="kicker__num">04</span>Explore</p>
+        <h2 class="h2" id="explore-title">Explore os sistemas de flare</h2>
+        <p class="section-head__lede">Selecione um ponto da ilustração para ver a foto e as características de cada equipamento.</p>
+      </header>
+
+      <div class="explorer reveal reveal--zoom">
+        <div class="explorer__stage">
+          <svg class="explorer__art" viewBox="0 0 1000 560" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="ex-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A6FC0"/><stop offset="1" stop-color="#05417F"/></linearGradient>
+              <linearGradient id="ex-flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#EE6F00"/><stop offset="1" stop-color="#FDC800"/></linearGradient>
+              <pattern id="ex-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+            </defs>
+            <rect width="1000" height="560" fill="url(#ex-sky)"/>
+            <rect width="1000" height="560" fill="url(#ex-grid)"/>
+            <path d="M-20 500 C 260 470, 560 520, 1020 488" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.5"/>
+            <!-- unidade de processo (fundo, esmaecida) -->
+            <g class="ex-plant" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2">
+              <path d="M540 470V300h18v170M570 470V250h14v220M596 470V330h30v140M640 470V280h12v190M664 470V350h26v120"/>
+              <path d="M540 340h150M540 400h150"/>
+            </g>
+            <line x1="0" y1="470" x2="1000" y2="470" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+            <!-- stack -->
+            <g class="ex-stack" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round">
+              <path d="M150 470V118M140 470l10-352 10 352"/>
+              <path d="M150 180 60 470M150 180l90 290M150 290 92 470M150 290l58 180" stroke-opacity=".45" stroke-width="1.4"/>
+              <path d="M136 200h28M134 280h32M132 360h36M130 430h40"/>
+              <rect x="140" y="104" width="20" height="16"/>
+            </g>
+            <path class="ex-flame" d="M150 102c-14-10-12-30-2-46 2 12 10 16 12 26 6-8 4-20 2-26 12 14 14 36-12 46z" fill="url(#ex-flame)"/>
+            <!-- enclausurado -->
+            <g class="ex-encl" fill="none" stroke="#fff" stroke-width="2.2">
+              <ellipse cx="400" cy="250" rx="56" ry="14"/>
+              <path d="M344 250v206c0 8 25 14 56 14s56-6 56-14V250"/>
+              <path d="M344 300c0 8 25 14 56 14s56-6 56-14M344 350c0 8 25 14 56 14s56-6 56-14M344 400c0 8 25 14 56 14s56-6 56-14" stroke-opacity=".5"/>
+            </g>
+            <!-- ground -->
+            <g class="ex-ground" fill="none" stroke="#fff" stroke-width="2.2">
+              <path d="M730 470V380h250v90"/>
+              <path d="M760 380v90M790 380v90M820 380v90M850 380v90M880 380v90M910 380v90M940 380v90" stroke-opacity=".45" stroke-width="1.4"/>
+            </g>
+            <path class="ex-flame ex-flame--g" d="M815 380c-14-8-12-26 0-40 0 10 8 14 10 22 4-6 4-14 2-20 10 12 10 30-12 38zM895 380c-14-8-12-26 0-40 0 10 8 14 10 22 4-6 4-14 2-20 10 12 10 30-12 38z" fill="url(#ex-flame)"/>
+            <rect class="ex-hglow" x="720" y="372" width="270" height="10" rx="5" fill="#FDC800" opacity=".35"/>
+          </svg>
+
+          <fieldset class="hotspots">
+            <legend class="sr-only">Escolha um equipamento para conhecer</legend>
+            <input class="sr-only" type="radio" name="equip" id="eq-stack" value="stack" checked>
+            <label for="eq-stack" class="hotspot" style="--x:15%;--y:14%"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">Stack Flare</span></label>
+            <input class="sr-only" type="radio" name="equip" id="eq-encl" value="enclausurado">
+            <label for="eq-encl" class="hotspot" style="--x:40%;--y:42%"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">Enclausurado</span></label>
+            <input class="sr-only" type="radio" name="equip" id="eq-ground" value="ground">
+            <label for="eq-ground" class="hotspot" style="--x:85.5%;--y:62%"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">Ground Flare</span></label>
+          </fieldset>
+          <p class="note note--on-dark explorer__note"><svg aria-hidden="true"><use href="#i-info"/></svg>Representação conceitual e ilustrativa. A disposição dos equipamentos não corresponde à localização real nas unidades da Braskem.</p>
+        </div>
+
+        <div class="explorer__panels" aria-live="polite">
+          <article class="panel panel--stack" aria-labelledby="p-stack">
+            <div class="panel__photo panel__photo--stack"><img src="assets/img/stack-flare-destaque.webp" width="777" height="810" loading="lazy" decoding="async" alt="Detalhe do stack flare da Braskem: a chama controlada saindo do queimador no topo da estrutura metálica, com a plataforma de acesso."></div>
+            <div class="panel__body">
+              <p class="panel__kicker">Sistema elevado</p>
+              <h3 id="p-stack">Stack Flare</h3>
+              <p>Realiza a queima controlada de gases em altura e é o tipo que geralmente se vê a longa distância.</p>
+              <ul><li>Recebe correntes de baixa pressão</li><li>Vapor de água para dispersão dos gases queimados</li><li>Processo restrito, controlado e fiscalizado pelos órgãos ambientais</li></ul>
+              <a class="link-arrow" href="#stack">Ver detalhes do stack flare<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="panel panel--encl" aria-labelledby="p-encl">
+            <div class="panel__photo"><img src="assets/img/flare-enclausurado-detalhe.webp" width="640" height="890" loading="lazy" decoding="async" alt="Flare enclausurado da Braskem: cilindro metálico com plataformas amarelas."></div>
+            <div class="panel__body">
+              <p class="panel__kicker">Estrutura fechada</p>
+              <h3 id="p-encl">Ground Flare Enclausurado</h3>
+              <p>Um tipo de ground flare com impacto menor de visibilidade.</p>
+              <ul><li>Mesma função de segurança dos demais tipos</li><li>Atua com o stack nos gases da área quente</li><li>Não tem capacidade de queima suficiente em todos os casos</li></ul>
+              <a class="link-arrow" href="#enclausurado">Ver detalhes do enclausurado<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="panel panel--ground" aria-labelledby="p-ground">
+            <div class="panel__photo"><img src="assets/img/ground-flare.webp" width="660" height="690" loading="lazy" decoding="async" alt="Ground flare da Braskem com chamas acima da estrutura de painéis."></div>
+            <div class="panel__body">
+              <p class="panel__kicker">Nível do solo</p>
+              <h3 id="p-ground">Ground Flare</h3>
+              <p>Combustão de alta pressão, para queima de grandes volumes.</p>
+              <ul><li>Geralmente para os gases da área fria</li><li>Luminosidade alta e horizontal, mais visível à noite</li><li>Pode causar, eventualmente, sensação de tremor</li></ul>
+              <a class="link-arrow" href="#ground">Ver detalhes do ground flare<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 · COMPARE ============ -->
+  <section class="compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="kicker"><span class="kicker__num">05</span>Compare</p>
+        <h2 class="h2" id="compare-title">Compare os sistemas</h2>
+        <p class="section-head__lede">As principais diferenças entre os três equipamentos, segundo as informações da Braskem.</p>
+      </header>
+      <div class="table-wrap reveal reveal--zoom">
+        <table class="ctable">
+          <caption class="sr-only">Comparativo entre stack flare, ground flare e flare enclausurado</caption>
+          <thead>
+            <tr>
+              <td class="ctable__corner"></td>
+              <th scope="col"><svg aria-hidden="true"><use href="#g-stack"/></svg>Stack Flare</th>
+              <th scope="col"><svg aria-hidden="true"><use href="#g-ground"/></svg>Ground Flare</th>
+              <th scope="col"><svg aria-hidden="true"><use href="#g-encl"/></svg>Enclausurado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><svg aria-hidden="true"><use href="#i-elevated"/></svg>Posicionamento</th>
+              <td data-label="Stack Flare">Estrutura elevada; queima em altura</td>
+              <td data-label="Ground Flare">Próximo ao nível do solo</td>
+              <td data-label="Enclausurado">Tipo de ground flare, com estrutura mais fechada</td>
+            </tr>
+            <tr>
+              <th scope="row"><svg aria-hidden="true"><use href="#i-pressure"/></svg>Características operacionais</th>
+              <td data-label="Stack Flare">Recebe correntes de baixa pressão; vapor de água para dispersão dos gases queimados</td>
+              <td data-label="Ground Flare">Combustão de alta pressão; queima de grandes volumes</td>
+              <td data-label="Enclausurado">Capacidade de queima não é suficiente em todos os casos</td>
+            </tr>
+            <tr>
+              <th scope="row"><svg aria-hidden="true"><use href="#i-eye"/></svg>Visibilidade</th>
+              <td data-label="Stack Flare">Pode ser visto a longas distâncias</td>
+              <td data-label="Ground Flare">Luminosidade alta e horizontal; bastante visível à noite</td>
+              <td data-label="Enclausurado">Impacto menor de visibilidade</td>
+            </tr>
+            <tr>
+              <th scope="row"><svg aria-hidden="true"><use href="#i-gas"/></svg>Aplicação descrita</th>
+              <td data-label="Stack Flare">Geralmente gases da área quente, junto com o enclausurado</td>
+              <td data-label="Ground Flare">Geralmente gases da área fria, em grandes volumes e pressão</td>
+              <td data-label="Enclausurado">Gases da área quente, junto com o stack</td>
+            </tr>
+            <tr>
+              <th scope="row"><svg aria-hidden="true"><use href="#i-tremor"/></svg>Percepção no entorno</th>
+              <td data-label="Stack Flare">Visibilidade ampla, mas processo restrito, controlado e fiscalizado</td>
+              <td data-label="Ground Flare">Eventual sensação de “tremor” durante a queima</td>
+              <td data-label="Enclausurado">Menor visibilidade externa da queima</td>
+            </tr>
+            <tr class="ctable__common">
+              <th scope="row"><svg aria-hidden="true"><use href="#i-shield"/></svg>Função</th>
+              <td colspan="3" data-label="Todos os tipos">Todos desempenham a mesma função de segurança</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 08 · FAQ ============ -->
+  <section class="faq" id="duvidas" aria-labelledby="faq-title">
+    <div class="container faq__grid">
+      <header class="section-head reveal">
+        <p class="kicker"><span class="kicker__num">06</span>Dúvidas</p>
+        <h2 class="h2" id="faq-title">Perguntas frequentes</h2>
+        <p class="section-head__lede">Respostas elaboradas a partir das informações oficiais da Braskem.</p>
+      </header>
+      <div class="faq__list reveal stagger">
+        <details name="faq" class="qa" open>
+          <summary>O que é um flare?</summary>
+          <div class="qa__a"><p>É um dispositivo de segurança utilizado mundialmente pelas indústrias químicas, petroquímicas e refinarias para a queima controlada e segura de gases industriais. É acionado de forma controlada e com previsibilidade, sempre que necessário.</p></div>
+        </details>
+        <details name="faq" class="qa">
+          <summary>Por que as indústrias utilizam sistemas de flare?</summary>
+          <div class="qa__a"><p>Porque o flare é essencial para que a atividade industrial aconteça de forma segura. O sistema segue os mais rigorosos padrões e normas internacionais de segurança da indústria.</p></div>
+        </details>
+        <details name="faq" class="qa">
+          <summary>Por que existem diferentes tipos de flare?</summary>
+          <div class="qa__a"><p>Para atender às características de cada operação industrial. De acordo com o volume, o tipo dos gases e a etapa dos processos, a queima é direcionada para o tipo de flare apropriado — ou para mais de um, em alguns casos. Todos desempenham a mesma função de segurança.</p></div>
+        </details>
+        <details name="faq" class="qa">
+          <summary>Por que algumas chamas podem ser vistas a longas distâncias?</summary>
+          <div class="qa__a"><p>O stack flare é instalado em uma estrutura elevada e realiza a queima em altura — por isso, é o que geralmente conseguimos ver a longa distância. Apesar da visibilidade ampla, é um processo restrito e controlado, além de fiscalizado pelos órgãos ambientais.</p></div>
+        </details>
+        <details name="faq" class="qa">
+          <summary>Por que o Ground Flare é mais perceptível durante a noite?</summary>
+          <div class="qa__a"><p>O ground flare é usado para a queima de grandes volumes e pressão, com luminosidade alta e “horizontal”. Por isso, fica bastante visível principalmente quando é acionado à noite.</p></div>
+        </details>
+        <details name="faq" class="qa">
+          <summary>Por que eventualmente é possível sentir uma sensação de tremor?</summary>
+          <div class="qa__a"><p>O ground flare fica no chão e é usado para a queima de grandes volumes. Por isso, seu impacto também é sensorial: é ele que causa, eventualmente, a sensação de “tremor” durante a queima.</p></div>
+        </details>
+        <details name="faq" class="qa">
+          <summary>Qual é a diferença entre um flare convencional e um enclausurado?</summary>
+          <div class="qa__a"><p>O enclausurado é um tipo de ground flare com estrutura mais fechada, que tem impacto menor de visibilidade. Ele desempenha a mesma função de segurança, mas não tem capacidade de queima suficiente em todos os casos. Nas unidades do ABC, a Braskem utiliza o stack flare e o ground flare, que pode ser visível ou enclausurado.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 09 · ENCERRAMENTO ============ -->
+  <section class="closing" aria-labelledby="closing-title">
+    <svg class="closing__art" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="cl-warm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EE6F00"/><stop offset="1" stop-color="#FDC800"/></linearGradient></defs>
+      <path d="M-20 -20 H1460 V300 C 1180 80, 760 0, -20 40 Z" fill="url(#cl-warm)"/>
+      <path d="M-40 760 C 300 700, 600 760, 860 790 S 1300 700, 1480 560" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.6"/>
+      <path d="M200 880 C 600 760, 1100 600, 1480 380" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.6"/>
+    </svg>
+    <div class="container closing__grid">
+      <div class="closing__copy reveal">
+        <img class="closing__logo" src="assets/img/logo-braskem-negativo.png" width="366" height="110" loading="lazy" alt="Braskem">
+        <h2 class="h2" id="closing-title">Informação que aproxima</h2>
+        <p>Comunicar com transparência às comunidades do entorno como os sistemas de flare funcionam é parte do diálogo da Braskem com quem vive perto de suas unidades industriais.</p>
+        <p>Quando a chama de um flare é vista, ela indica um sistema de segurança em funcionamento: uma queima controlada, prevista e realizada de acordo com os mais rigorosos padrões e normas internacionais.</p>
+        <a class="btn btn--primary" href="https://www.braskem.com.br/" target="_blank" rel="noopener">Conheça mais sobre a Braskem<svg aria-hidden="true"><use href="#i-external"/></svg><span class="sr-only">(abre em nova aba)</span></a>
+      </div>
+      <figure class="closing__media reveal reveal--right">
+        <div class="closing__photo">
+          <img src="assets/img/equipe-operacao.webp" width="518" height="366" loading="lazy" decoding="async" alt="Profissional da Braskem, de uniforme azul e rádio comunicador, analisa um documento diante de uma unidade industrial." data-parallax="0.04">
+        </div>
+        <div class="closing__photo2">
+          <img src="assets/img/vista-aerea-unidade.webp" width="733" height="511" loading="lazy" decoding="async" alt="Vista aérea de unidade industrial da Braskem, com áreas de processo, tanques e lago, cercada pela cidade.">
+        </div>
+        <figcaption>Fotos: Braskem</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 10 · FOOTER ============ -->
+<footer class="foot">
+  <div class="foot__sponsor">
+    <div class="container foot__sponsor-inner">
+      <div class="foot__brand">
+        <span class="foot__tag">Conteúdo patrocinado por</span>
+        <img src="assets/img/logo-braskem-negativo.png" width="366" height="110" loading="lazy" alt="Braskem">
+      </div>
+      <ul class="foot__links" aria-label="Links institucionais da Braskem">
+        <li><a href="https://www.braskem.com/a-braskem" target="_blank" rel="noopener">A Braskem<span class="sr-only"> (abre em nova aba)</span></a></li>
+        <li><a href="https://www.braskem.com/contato" target="_blank" rel="noopener">Fale com a Braskem<span class="sr-only"> (abre em nova aba)</span></a></li>
+        <li><a href="https://www.braskem.com.br/politica-de-privacidade" target="_blank" rel="noopener">Privacidade Braskem<span class="sr-only"> (abre em nova aba)</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__dg">
+    <div class="container foot__dg-inner">
+      <a href="https://www.dgabc.com.br/" class="foot__dg-logo" aria-label="Diário do Grande ABC — página inicial"><img src="assets/img/logo-dgabc-branco.png" width="548" height="48" loading="lazy" alt="Diário do Grande ABC"></a>
+      <ul class="foot__links" aria-label="Links institucionais do Diário do Grande ABC">
+        <li><a href="https://www.dgabc.com.br/Assinaturas/Produtos">Assine</a></li>
+        <li><a href="https://www.dgabc.com.br/midiakit/">Anuncie</a></li>
+        <li><a href="https://www.dgabc.com.br/Servicos/Faleconosco">Fale conosco</a></li>
+        <li><a href="https://www.dgabc.com.br/Servicos/Politica">Política de privacidade</a></li>
+      </ul>
+      <p class="foot__legal">Este é um conteúdo patrocinado, produzido com informações fornecidas pela Braskem. <br class="hide-sm">© <span data-year>2026</span> Diário do Grande ABC. Todos os direitos reservados. CNPJ 57.541.377/0001-75.</p>
+      <a class="foot__top" href="#topo">Voltar ao topo<svg aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
